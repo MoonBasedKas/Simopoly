@@ -1,0 +1,38 @@
+go, 9
+b1, 1
+income tax, 7
+b2, 1
+Community Chest, 5
+Rail 1, 10
+t1, 1
+chance, 6
+t2, 1
+t3, 1
+JAIL, 4
+p1, 1
+electric company, 2
+p2, 1
+p3, 1
+Rail 2, 10
+o1, 1
+Community Chest, 5
+o2, 1
+o3, 1
+Free parking, 11
+r1, 1
+chance, 6
+r2, 1
+r3, 1
+Rail 3, 10
+y1, 1
+y2, 1
+Water company, 2
+y3, 1
+Go to Jail, 3
+g1, 1
+g2, 1
+Community Chest, 5
+Rail 4, 10
+bl1, 1
+property tax, 8
+bl2, 1
