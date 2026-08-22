@@ -1,31 +1,40 @@
+#define COLOR_SETS 10
+
 struct tile {
 	char *name;
 	int id;
 	int cost; // Cost to purchase.
 	int type; 
-	int **price; // Cost to land on.
+	int *price; // Cost to land on.
 	int level;
 	int owner; // Could probably make this a pointer to just directly manipulate.
 	int color;
-	struct tile **same_set;
 	int monopoly; // Does a player own this tile and the entire color set.
+};
+
+struct color_set{
+	struct tile *tiles;
+	int color;
+	int monopoly; // true or false
+	int quantity;
 };
 
 enum PROPERTY_TYPE{
 	LAND = 1,
-	UTILITY,
-	GOTO_JAIL,
-	JAIL,
-	COMMUNITY_CHEST,
-	CHANCE,
-	NO_EFFECT, // Free parking, go, jail, etc.
-	PROPERTY_TAX,
-	WEALTH_TAX,
-	GO,
-	RAILROAD,
-	FREE_PARKING
+	UTILITY = 2,
+	GOTO_JAIL = 3,
+	JAIL = 4,
+	COMMUNITY_CHEST = 5,
+	CHANCE = 6,
+	NO_EFFECT = 7, // Free parking, go, jail, etc.
+	PROPERTY_TAX = 8,
+	WEALTH_TAX = 9,
+	GO = 10,
+	RAILROAD = 11,
+	FREE_PARKING = 12
 };
 
+//Utilities and Railroads are indexed backwards with 10 total so far.
 enum COLORS{
-	BROWN = 1, TEAL, PINK, ORANGE, RED, YELLOW, GREEN, BLUE
+	BROWN = 0, TEAL = 1, PINK, ORANGE, RED, YELLOW, GREEN, BLUE, RAILROAD = -1, UTILITY, -2
 };

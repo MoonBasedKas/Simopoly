@@ -6,7 +6,11 @@ struct player{
 	int money;
 	struct tile **owned;
 	int jail; 
+	// How many total of each are owned. Used to determine what to charge.
+	int utilities;
+	int railroads;
 };
+
 
 
 
