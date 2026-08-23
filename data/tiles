@@ -4,7 +4,7 @@ b1, 1
 income tax, 7
 b2, 1
 Community Chest, 5
-Rail 1, 10
+Rail 1, 10, 9, 50, 100, 150, 200, 250, 300
 t1, 1
 chance, 6
 t2, 1
@@ -14,7 +14,7 @@ p1, 1
 electric company, 2
 p2, 1
 p3, 1
-Rail 2, 10
+Rail 2, 10, 9, 50, 100, 150, 200, 250, 300
 o1, 1
 Community Chest, 5
 o2, 1
@@ -24,7 +24,7 @@ r1, 1
 chance, 6
 r2, 1
 r3, 1
-Rail 3, 10
+Rail 3, 10, 9, 50, 100, 150, 200, 250, 300
 y1, 1
 y2, 1
 Water company, 2
@@ -33,7 +33,7 @@ Go to Jail, 3
 g1, 1
 g2, 1
 Community Chest, 5
-Rail 4, 10
+Rail 4, 10, 9, 50, 100, 150, 200, 250, 300
 bl1, 1
 property tax, 8
 bl2, 1
