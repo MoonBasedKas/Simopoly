@@ -1,5 +1,11 @@
 #define COLOR_SETS 10
 
+struct board_data{
+    struct tile *tiles;
+    struct color_set *tile_colors;
+    
+}
+
 struct tile {
 	char *name;
 	int id;
@@ -36,5 +42,5 @@ enum PROPERTY_TYPE{
 
 //Utilities and Railroads are indexed backwards with 10 total so far.
 enum COLORS{
-	BROWN = 0, TEAL = 1, PINK, ORANGE, RED, YELLOW, GREEN, BLUE, RAILROAD = -1, UTILITY, -2
+	BROWN = 0, TEAL = 1, PINK, ORANGE, RED, YELLOW, GREEN, BLUE, RAILROAD, UTILITY
 };
